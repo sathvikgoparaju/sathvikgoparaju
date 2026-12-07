@@ -12,7 +12,4 @@ I'm Goparaju B V Sathvik, a B.Tech Computer Science and Engineering student at S
 ![](https://streak-stats.demolab.com/?user=sathvikgoparaju&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sathvikgoparaju&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=sathvikgoparaju&icon=0&color=0)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
